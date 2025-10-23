@@ -1,0 +1,61 @@
+header img
+{
+    max-width: 100%;
+}
+.menu
+{
+    background-color:#0d6efd ;
+    
+}
+.menu ul li{
+    margin-left: 20px;
+    
+}
+.baner img
+{
+max-width: 100%;
+}
+.anh
+{
+    max-width: 100%;
+}
+.f
+{
+    margin-top: 10px;
+}
+.f a
+{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.anh1
+{
+    max-width: 100%;
+    float: left;
+}
+.xemthem
+{
+    text-align: center;
+    
+}
+footer
+{
+    background-color:#0d6efd;
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    font-size: 30px;
+    
+}
+.anh2
+{
+    max-width: 100%;
+    border-radius: 10px;
+}
+.g a
+{
+    text-decoration: none;
+    color: gray;
+}
